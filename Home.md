@@ -36,6 +36,5 @@ To be updated.
 ## Timeline (HTML CSS)
 | Week | Projects |
 |--------|--------|
-| 1 | [project 1](https://www.frontendmentor.io/challenges/order-summary-component-QlPmajDUj) &  [project 2](https://www.frontendmentor.io/challenges/stats-preview-card-component-8JqbgoU62)
-|--------|--------|
+| 1 | [project 1](https://www.frontendmentor.io/challenges/order-summary-component-QlPmajDUj) 
 | 2 | [project 2](https://www.frontendmentor.io/challenges/stats-preview-card-component-8JqbgoU62)
